@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://Bizimana61.github.io/jerome-site/sitemap.xml
