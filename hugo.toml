@@ -1,0 +1,55 @@
+baseURL = "https://Bizimana61.github.io/jerome-site/"   
+languageCode = "en-us"
+title = "Jerome Bizimana — Business Card Site"
+theme = "PaperMod"
+# Optional: enable build options etc
+enableRobotsTXT = true
+
+[params]
+  # Site / author info
+  author = "Jerome Bizimana"
+  description = "Business-card website and blog built with Hugo & PaperMod"
+  dateFormat = "Jan 2, 2006"
+  showReadingTime = true
+
+  # Visual / theme choices
+  themeColor = "auto"       # "auto" uses system preference; you can set "light" or "dark"
+  mainSections = ["posts"]  # Sections used for blog listing
+  enableSearch = true
+  showShareButtons = true
+
+  # Profile / avatar (place an image at static/images/profile-photo.jpg)
+  profile = "/images/profile-photo.jpg"
+  profilePlain = true
+
+  # Social links (PaperMod supports these keys)
+  [params.social]
+    github = "https://github.com/Bizimana61"
+    linkedin = "https://www.linkedin.com/in/jerome-bizimana"
+    email = "mailto:bizimanajerome17@gmail.com"
+
+  # Footer / copyright
+  copyright = "© 2025 Jerome Bizimana. All rights reserved."
+  # PaperMod-specific tweaks (safe defaults)
+  hidePoweredBy = false
+  showReadingTime = true
+  showToc = true
+  tocLevels = "1..2"
+# site menu
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  identifier = "blog"
+  name = "Blog"
+  url = "/posts/"
+  weight = 2
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 3
