@@ -60,8 +60,3 @@ Notes:
 - If you'd like, I can add an image-optimizing step or a small script to resize/convert the photo automatically before committing.
 - If you prefer to vendor the theme instead of a git submodule, clone the theme into `themes/PaperMod`.
 
-If you'd like, I can:
-
-- Add a contact page with a Formspree form snippet.
-- Tweak the PaperMod config to match the layout of Prof. Stephens-Martinez or Noam Chomsky example.
-use this profile picture please: ![alt text](IMG_3900.jpeg)
